@@ -84,7 +84,7 @@ const RevoltVoiceChat = () => {
       }
 
       console.log('Connecting to WebSocket...');
-      wsRef.current = new WebSocket('ws://localhost:5000');
+      wsRef.current = new WebSocket('wss://revai-rhmy.onrender.com');
       
       wsRef.current.onopen = () => {
         console.log('WebSocket connected');
